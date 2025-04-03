@@ -1,0 +1,93 @@
+import React from 'react';
+import { motion } from 'framer-motion';
+import { Github, Linkedin, Mail, Twitter } from 'lucide-react';
+import AnimatedName from './AnimatedName';
+import { Canvas } from '@react-three/fiber';
+import DeveloperModel from './DeveloperModel';
+
+const HeroSection: React.FC = () => {
+  const staggerContainer = {
+    hidden: { opacity: 0 },
+    visible: {
+      opacity: 1,
+      transition: {
+        staggerChildren: 0.1
+      }
+    }
+  };
+
+  return (
+    <section id="home" className="pt-32 pb-20 relative">
+      <div className="hero-gradient absolute inset-0"></div>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <motion.div
+            className="text-left"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+          >
+            <h1 className="text-4xl tracking-tight font-extrabold text-white sm:text-5xl md:text-6xl">
+              <AnimatedName name="Divyam Sharma" />
+              <span className="block gradient-text mt-2">MERN Stack Developer</span>
+            </h1>
+            <p className="mt-3 text-base text-gray-300 sm:text-xl md:mt-5 md:text-xl md:max-w-3xl">
+              Building robust web applications with Typescript, Next.js, MongoDB, Express.js, React, and Node.js
+            </p>
+            <motion.div
+              className="mt-5 flex space-x-6"
+              variants={staggerContainer}
+              initial="hidden"
+              animate="visible"
+            >
+              <motion.a
+                href="https://github.com/Divyamsharma-18"
+                target='_blank'
+                className="text-gray-300 hover:text-white transition-colors social-icon"
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.95 }}
+              >
+                <Github size={24} />
+              </motion.a>
+              <motion.a
+                href="https://www.linkedin.com/in/divyam-sharma-6ba700249/"
+                target='_blank'
+                className="text-gray-300 hover:text-white transition-colors social-icon"
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.95 }}
+              >
+                <Linkedin size={24} />
+              </motion.a>
+              <motion.a
+                href="https://x.com/Heydivyamsharma"
+                target='_blank'
+                className="text-gray-300 hover:text-white transition-colors social-icon"
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.95 }}
+              >
+                <Twitter size={24} />
+              </motion.a>
+              <motion.a
+                href="mailto:divyamsharmaworks@gmail.com"
+                className="text-gray-300 hover:text-white transition-colors social-icon"
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.95 }}
+              >
+                <Mail size={24} />
+              </motion.a>
+            </motion.div>
+          </motion.div>
+          <div className="hidden lg:block h-[400px] relative">
+            <Canvas>
+              <ambientLight intensity={0.5} />
+              <pointLight position={[10, 10, 5]} intensity={1} />
+              <DeveloperModel />
+            </Canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default HeroSection;

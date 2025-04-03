@@ -1,0 +1,269 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom cursor */
+* {
+  cursor: none !important;
+}
+
+.custom-cursor {
+  pointer-events: none;
+  position: fixed;
+  z-index: 9999;
+  width: 20px;
+  height: 20px;
+  clip-path: polygon(
+    50% 0%,
+    61% 35%,
+    98% 35%,
+    68% 57%,
+    79% 91%,
+    50% 70%,
+    21% 91%,
+    32% 57%,
+    2% 35%,
+    39% 35%
+  );
+  background: #ffd700;
+  mix-blend-mode: screen;
+  transition: transform 0.1s ease;
+}
+
+.star {
+  position: fixed;
+  width: 2px;
+  height: 2px;
+  background: white;
+  border-radius: 50%;
+}
+
+.star:nth-child(3n) {
+  animation: twinkle 2s infinite;
+}
+
+.star:nth-child(3n + 1) {
+  animation: twinkle 2.5s infinite;
+}
+
+.star:nth-child(3n + 2) {
+  animation: twinkle 1.5s infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.floating-nav {
+  backdrop-filter: blur(8px);
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.floating-nav:hover {
+  transform: translateY(-2px);
+}
+
+.skill-card {
+  transform-style: preserve-3d;
+  perspective: 1000px;
+  transition: transform 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateZ(20px) rotateX(5deg) rotateY(5deg);
+}
+
+.project-card {
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  box-shadow: none;
+}
+
+.project-card::before {
+  content: 'none' !important;
+  display: none;
+  position: absolute;
+  top: -100%;
+  left: -100%;
+  width: 300%;
+  height: 300%;
+  background: linear-gradient(45deg, transparent, rgba(147, 51, 234, 0.2), transparent);
+  transform: rotate(45deg);
+  transition: all 0.5s ease;
+}
+
+.project-card:hover::before {
+  top: -50%;
+  left: -50%;
+}
+
+.project-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.social-icon {
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  transform: translateY(-3px) scale(1.1);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #030508;
+}
+
+.gradient-text {
+  background: linear-gradient(45deg, #4f46e5, #818cf8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-gradient {
+  background: radial-gradient(circle at center, rgba(79, 70, 229, 0.15) 0%, transparent 70%);
+}
+
+.hover-letter {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.hover-letter:hover {
+  transform: translateY(-5px) rotate(10deg) scale(1.2);
+  color: #818cf8;
+}
+
+.alien-message {
+  position: relative;
+  background: rgba(147, 51, 234, 0.1);
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 30px;
+  border: 1px solid rgba(147, 51, 234, 0.2);
+}
+
+.alien-message::before {
+  content: '👽';
+  position: absolute;
+  top: -20px;
+  left: 20px;
+  font-size: 24px;
+}
+
+/* Hopping Animation */
+.hopping-rabbit {
+  display: inline-block;
+  animation: hop 1s ease-in-out infinite;
+}
+
+/* Keyframes for the hop */
+.hopping-rabbit {
+  display: inline-block;
+  animation: hop 1s infinite ease-in-out;
+}
+
+@keyframes hop {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-18px); }
+}
+
+
+.glass-effect {
+  background: rgba(255, 255, 255, 0.1); /* More Transparent */
+  backdrop-filter: blur(80px); /* Increased Blurry Glass Effect */
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  padding: 1.5rem;
+  border-radius: 12px;
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+
+.speech-bubble {
+  position: relative;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.speech-bubble::before {
+  content: "";
+  position: absolute;
+  top: -20px; /* 👈 Move tail to top */
+  left: 20%; /* 👈 Adjust to point towards rabbit */
+  transform: translateX(-50%);
+  border-width: 12px;
+  border-style: solid;
+  border-color: transparent transparent rgba(255, 255, 255, 0.1) transparent; /* Glassy Tail */
+  backdrop-filter: blur(10px);
+}
+
+@media (min-width: 1024px) {
+  .glass-card {
+    position: absolute;
+    right: 5%;
+    top: 50%;
+    transform: translateY(-50%);
+    max-width: 400px; /* Adjust width if needed */
+  }
+}
+
+.card-container {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10; /* To make sure the card is above other content */
+  width: 80%;
+  max-width: 500px; /* You can adjust the max-width */
+  padding: 1.5rem;
+  box-sizing: border-box;
+  text-align: center;
+  opacity: 0; /* Initially hidden */
+  pointer-events: none; /* Prevent interaction while invisible */
+  transform: scale(0.8); /* Start scaled down */
+}
+
+
+.card-container.show {
+  opacity: 1; /* Fully visible */
+  pointer-events: auto; /* Allow interaction */
+  transform: scale(1); /* Scale it to normal size */
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Dark background */
+  z-index: 9;
+  display: none; /* Hidden by default */
+}
+
+.overlay.show {
+  display: block; /* Show the overlay when card is visible */
+}
+
+@keyframes shine {
+  0% { color: white; }
+  50% { color: #9a9fa9; } /* gray-500 */
+  100% { color: white; }
+}
+
+.shiny-text {
+  animation: shine 1.2s infinite alternate;
+}
