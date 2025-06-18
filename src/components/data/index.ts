@@ -49,6 +49,14 @@ export const projects = [
     image: "/images/AnalogClockWithAlarm.png",
     link: "https://analogclockwithalarm.netlify.app/"
   },
+  ,
+  {
+    title: "Nintendo Login Form",
+    description: "A playful yet polished login interface inspired by Nintendo’s aesthetic, featuring vibrant visuals, smooth transitions, and a clean user experience tailored for game lovers.",
+    tech: ["JavaScript", "CSS", "HTML"],
+    image: "/images/NintendoForm.png",
+    link: "https://nintendo-login-form.netlify.app/" 
+  },
   {
     title: "Currency Exchange Dashboard",
     description: " A high-tech, real-time sleek and interactive dashboard  currency tracker with seamless conversions and a futuristic UI.",
