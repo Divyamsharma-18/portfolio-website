@@ -7,7 +7,7 @@ const ContactSection: React.FC = () => {
   const [emailCopied, setEmailCopied] = useState(false);
   const [isSending, setIsSending] = useState(false);
   // const [fortuneMessage, setFortuneMessage] = useState("");
-  const email = "contact@example.com";
+  const email = "divyamsharmaworks@gmail.com";
 
   // const fortunes = [
   //   "Your next email could change your life!",
