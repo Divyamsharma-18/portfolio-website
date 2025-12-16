@@ -84,16 +84,13 @@ const SurpriseSection: React.FC = () => {
         <h2 className="text-2xl font-extrabold shiny-text  mb-6">
           You've Come So Far, A Lil Surprise for You! <br /> Click the Easter Bunny!
         </h2>
-
         <motion.div
           className="inline-flex items-center cursor-pointer text-5xl"
           whileHover={{ scale: 1.1 }}
           whileTap={{ scale: 0.95 }}
-          onClick={handleCardClick}
-        >
+          onClick={handleCardClick}>
           <span className="hopping-rabbit">🐇</span>
         </motion.div>
-
         {showCard && (
           <div className="fixed inset-0 flex items-center justify-center bg-black bg-opacity-50 z-50">
             <motion.div
@@ -101,8 +98,7 @@ const SurpriseSection: React.FC = () => {
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.8 }}
-              transition={{ duration: 0.5 }}
-            >
+              transition={{ duration: 0.5 }}>
               <p className="text-xl text-indigo-100">
                 <span className="text-red-400">
                   "Ouch! That hurts! I've been waiting for you since eternity. Hi, I'm Divit, I see, they were not wrong, you do look quite cute 😳!"

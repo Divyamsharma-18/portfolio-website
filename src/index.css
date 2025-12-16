@@ -233,7 +233,6 @@ html {
   transform: scale(0.8); /* Start scaled down */
 }
 
-
 .card-container.show {
   opacity: 1; /* Fully visible */
   pointer-events: auto; /* Allow interaction */
@@ -241,14 +240,13 @@ html {
   transition: transform 0.4s ease, opacity 0.4s ease;
 }
 
-
 .overlay {
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
-  background-color: rgba(0, 0, 0, 0.5); /* Dark background */
+  background-color: rgba(0, 0, 0, 0.5); 
   z-index: 9;
   display: none; /* Hidden by default */
 }
@@ -259,10 +257,63 @@ html {
 
 @keyframes shine {
   0% { color: white; }
-  50% { color: #9a9fa9; } /* gray-500 */
+  50% { color: #9a9fa9; }
   100% { color: white; }
 }
 
 .shiny-text {
   animation: shine 1.2s infinite alternate;
+}
+
+:root {
+  --scroll-thumb-start: #818cf8; /* light indigo */
+  --scroll-thumb-end: #4f46e5;   /* deep indigo */
+  --scroll-track: rgba(255,255,255,0.02);
+  --scroll-outline: rgba(3,5,8,0.55);
+}
+
+html {
+  /* Firefox */
+  scrollbar-width: thin;
+  scrollbar-color: var(--scroll-thumb-start) var(--scroll-track);
+}
+
+/* WebKit-based browsers (Chrome, Edge, Safari) */
+::-webkit-scrollbar {
+  width: 16px;
+  height: 16px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--scroll-thumb-start), var(--scroll-thumb-end));
+  border-radius: 999px;
+  border: 3px solid var(--scroll-outline); /* gives a padded look */
+  backdrop-filter: blur(6px);
+  transition: filter 120ms ease, transform 120ms ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  filter: brightness(1.08);
+}
+
+/* Utility class for applying to specific containers */
+.scrollbar-classy {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scroll-thumb-start) var(--scroll-track);
+}
+.scrollbar-classy::-webkit-scrollbar { width: 16px; }
+.scrollbar-classy::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--scroll-thumb-start), var(--scroll-thumb-end));
+  border-radius: 999px;
+  border: 3px solid rgba(3,5,8,0.35);
+}
+
+@media (max-width: 640px) {
+  ::-webkit-scrollbar { width: 10px; }
+  .scrollbar-classy::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-thumb { border: 2px solid rgba(3,5,8,0.35); }
 }
