@@ -21,7 +21,7 @@ const ExperienceSection: React.FC = () => {
     {
       title: "Software Developer Engineer",
       company: "DevRhylme Foundation",
-      period: "October 2024 - Present",
+      period: "September 2024 - Present",
       description:
         "Led a team of developers in building scalable web applications using the MERN stack. Implemented microservices architecture and improved system performance by 40%.",
       achievements: [
