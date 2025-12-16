@@ -68,7 +68,7 @@ const AboutSection: React.FC = () => {
           </p>
 
           <p className="text-gray-300 font-medium text-center">
-            Let's connect,whether it’s about tech, open source, or just exchanging some real good programming jokes! 😄✨
+            Let's connect, whether it’s about tech, open source, or just exchanging some real good programming jokes! 😄✨
           </p>
         </motion.div>
       </div>
