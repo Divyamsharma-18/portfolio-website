@@ -38,15 +38,13 @@ const HeroSection: React.FC = () => {
               className="mt-5 flex space-x-6"
               variants={staggerContainer}
               initial="hidden"
-              animate="visible"
-            >
+              animate="visible">
               <motion.a
                 href="https://github.com/Divyamsharma-18"
                 target='_blank'
                 className="text-gray-300 hover:text-white transition-colors social-icon"
                 whileHover={{ scale: 1.1 }}
-                whileTap={{ scale: 0.95 }}
-              >
+                whileTap={{ scale: 0.95 }}>
                 <Github size={24} />
               </motion.a>
               <motion.a
@@ -71,8 +69,7 @@ const HeroSection: React.FC = () => {
                 href="mailto:divyamsharmaworks@gmail.com"
                 className="text-gray-300 hover:text-white transition-colors social-icon"
                 whileHover={{ scale: 1.1 }}
-                whileTap={{ scale: 0.95 }}
-              >
+                whileTap={{ scale: 0.95 }}>
                 <Mail size={24} />
               </motion.a>
               <motion.a
@@ -80,15 +77,13 @@ const HeroSection: React.FC = () => {
                 target="_blank"
                 className="text-gray-300 hover:text-white transition-colors social-icon mt-0.5"
                 whileHover={{ scale: 1.1 }}
-                whileTap={{ scale: 0.95 }}
-              >
+                whileTap={{ scale: 0.95 }}>
                 <svg
                   width="20"
                   height="20"
                   viewBox="0 0 90 120"
                   fill="currentColor"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
+                  xmlns="http://www.w3.org/2000/svg">
                   <path d="M28 10v100h14V70h30c15.5 0 28-12.5 28-28S87.5 10 72 10H28zm44 45H42V30h30c7 0 13 5 13 12s-6 13-13 13z" />
                 </svg>
               </motion.a>
@@ -106,5 +101,4 @@ const HeroSection: React.FC = () => {
     </section>
   );
 };
-
 export default HeroSection;
