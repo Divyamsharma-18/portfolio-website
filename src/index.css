@@ -26,7 +26,6 @@
     39% 35%
   );
   background: #ffd700;
-  mix-blend-mode: screen;
   transition: transform 0.1s ease;
 }
 

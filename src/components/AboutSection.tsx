@@ -60,7 +60,7 @@ const AboutSection: React.FC = () => {
           </p>
 
           <p className="text-gray-300">
-            But hey, coding isn’t my only superpower! I love building side projects that make life easier (or just more fun!)—think <span className="text-green-300">AI-powered productivity tools</span> and <span className="text-purple-300">real-time collaboration apps</span>. If it can make people’s lives better, I’m all in!
+            But hey, coding isn’t my only superpower! I love building side projects that make life easier (or just more fun!) think <span className="text-green-300">AI-powered productivity tools</span> and <span className="text-purple-300">real-time collaboration apps</span>. If it can make people’s lives better, I’m all in!
           </p>
 
           <p className="text-gray-400">
