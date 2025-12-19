@@ -75,9 +75,9 @@ const SkillsSection: React.FC = () => {
                 transition: { duration: 0.3, ease: "easeInOut" },
               }}
             >
-              <div className="flex items-center justify-center text-white text-2xl mb-2">
+              <div className="flex items-center justify-center text-white text-2xl sm:text-2xl mb-2">
                 <div className="mr-2">{skillIcons[skill]}</div>
-                <p className="text-lg font-medium">{skill}</p>
+                <p className="text-base sm:text-lg font-medium">{skill}</p>
               </div>
             </motion.div>
           ))}
