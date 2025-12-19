@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Github, Linkedin, Mail, Twitter } from 'lucide-react';
+import { Github, Linkedin, Mail, Twitter, Gamepad2 } from 'lucide-react';
+import { SiPeerlist } from "react-icons/si";
 import AnimatedName from './AnimatedName';
 import { Canvas } from '@react-three/fiber';
 import DeveloperModel from './DeveloperModel';
@@ -72,7 +73,7 @@ const HeroSection: React.FC = () => {
                 whileTap={{ scale: 0.95 }}>
                 <Mail size={24} />
               </motion.a>
-              <motion.a
+              {/* <motion.a
                 href="https://peerlist.io/divyamsharma"
                 target="_blank"
                 className="text-gray-300 hover:text-white transition-colors social-icon mt-0.5"
@@ -86,6 +87,22 @@ const HeroSection: React.FC = () => {
                   xmlns="http://www.w3.org/2000/svg">
                   <path d="M28 10v100h14V70h30c15.5 0 28-12.5 28-28S87.5 10 72 10H28zm44 45H42V30h30c7 0 13 5 13 12s-6 13-13 13z" />
                 </svg>
+              </motion.a> */}
+              <motion.a
+                href="https://peerlist.io/divyamsharma"
+                target="_blank"
+                className="text-gray-300 hover:text-white transition-colors social-icon mt-0.5"
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.95 }}>
+                <SiPeerlist size={21} />
+              </motion.a>
+              <motion.a
+                href="https://divyam-sharma.itch.io/"
+                target='_blank'
+                className="text-gray-300 -mt-[1px] hover:text-white transition-colors social-icon"
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.95 }}>
+                <Gamepad2 size={28} />
               </motion.a>
             </motion.div>
           </motion.div>
