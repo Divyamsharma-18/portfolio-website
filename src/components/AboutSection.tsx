@@ -33,8 +33,7 @@ const AboutSection: React.FC = () => {
           <img
             src={Portrait}
             alt="Divyam Sharma"
-            className="rounded-lg shadow-lg max-w-xs md:max-w-sm -ml-4 sm:-ml-0"
-          />
+            className="rounded-lg shadow-lg max-w-xs md:max-w-sm -ml-4 sm:-ml-0"/>
         </motion.div>
         <motion.div
           className="w-full md:w-1/2 text-lg leading-relaxed space-y-6 text-left"
