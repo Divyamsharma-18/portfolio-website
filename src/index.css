@@ -3,30 +3,49 @@
 @tailwind utilities;
 
 /* Custom cursor */
-* {
-  cursor: none !important;
-}
-
+/* Custom cursor */
 .custom-cursor {
+  display: none;
   pointer-events: none;
   position: fixed;
   z-index: 9999;
   width: 20px;
   height: 20px;
-  clip-path: polygon(
-    50% 0%,
-    61% 35%,
-    98% 35%,
-    68% 57%,
-    79% 91%,
-    50% 70%,
-    21% 91%,
-    32% 57%,
-    2% 35%,
-    39% 35%
-  );
+  clip-path: polygon(50% 0%,
+      61% 35%,
+      98% 35%,
+      68% 57%,
+      79% 91%,
+      50% 70%,
+      21% 91%,
+      32% 57%,
+      2% 35%,
+      39% 35%);
   background: #ffd700;
   transition: transform 0.1s ease;
+}
+
+@media (min-width: 768px) {
+
+  html,
+  body,
+  #root,
+  * {
+    cursor: none !important;
+  }
+
+  a,
+  button,
+  [role="button"],
+  input,
+  select,
+  textarea {
+    cursor: none !important;
+  }
+
+  .custom-cursor {
+    display: block;
+  }
 }
 
 .star {
