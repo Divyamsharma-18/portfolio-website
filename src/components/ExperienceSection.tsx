@@ -19,9 +19,23 @@ const ExperienceSection: React.FC = () => {
 
   const experiences = [
     {
+      title: "Associate Software Developer",
+      company: "Sagenext Infotech",
+      period: "September 2025 - November 2025",
+      description:
+        "Worked on internal and client-facing systems for fintech and cloud service products, focusing on CRM development, website maintenance, and performance improvements.",
+      achievements: [
+        "Built and enhanced a CRM system used by tax software and fintech clients.",
+        "Resolved a long-standing critical bug that was remain unresolved for over 2 years within a single day.",
+        "Managed and regularly updated the Cloud Hosting Service Provider website.",
+        "Handled SEO optimization and ongoing website performance maintenance.",
+        "Improved site visibility and stability through regular monitoring and fixes."
+      ]
+    },
+    {
       title: "Software Developer",
       company: "DevRhylme Foundation",
-      period: "September 2024 - Present",
+      period: "September 2024 - August 2025",
       description:
         "Led a team of developers in building scalable web applications using the MERN stack. Implemented microservices architecture and improved system performance by 40%.",
       achievements: [
@@ -42,8 +56,8 @@ const ExperienceSection: React.FC = () => {
         "Built and maintained full-stack features using the MERN stack with a focus on React and TypeScript.",
         "Built responsive, component-based UIs using Next.js and modern frontend practices.",
         "Created reusable APIs with Node.js and Express, integrating MongoDB for persistence.",
-    "Collaborated via Git, resolved bugs, and participated in regular code reviews.",
-    "Improved dev workflow by documenting shared components and API usage."
+        "Collaborated via Git, resolved bugs, and participated in regular code reviews.",
+        "Improved dev workflow by documenting shared components and API usage."
       ]
     }
   ];
