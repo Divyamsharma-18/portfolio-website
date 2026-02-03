@@ -19,7 +19,7 @@ const ExperienceSection: React.FC = () => {
 
   const experiences = [
     {
-      title: "Software Developer Engineer",
+      title: "Software Developer",
       company: "DevRhylme Foundation",
       period: "September 2024 - Present",
       description:
