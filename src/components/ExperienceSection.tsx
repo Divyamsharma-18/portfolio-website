@@ -29,7 +29,8 @@ const ExperienceSection: React.FC = () => {
         "Resolved a long-standing critical bug that was remain unresolved for over 2 years within a single day.",
         "Managed and regularly updated the Cloud Hosting Service Provider website.",
         "Handled SEO optimization and ongoing website performance maintenance.",
-        "Improved site visibility and stability through regular monitoring and fixes."
+        "Improved site visibility and stability through regular monitoring and fixes.",
+        "Handled deployments, monitoring, and updates using cloud and DevOps practices."
       ]
     },
     {
