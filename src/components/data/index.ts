@@ -25,7 +25,7 @@ export const projects = [
     title: "DreamDwell",
     description: "Frontend application for a real estate platform, allowing users to explore property listings, view details, and filter searches seamlessly with great UI.",
     tech: [ "React.js", "Node.js", "ScrollReveal","JavaScript", "Swiper","Tailwind"],
-    image: "/images/DreamDwell.png",
+    image: "/images/DreamDwell.webp",
     link: "https://dreamdwell-realestate.netlify.app/" 
   },
   {
