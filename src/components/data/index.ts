@@ -18,7 +18,7 @@ export const projects = [
     title: "Aimra Recharge App",
     description: "A recharge platform enabling users to recharge mobile, DTH, electricity, gas, and more, with real-time payment processing and plan browsing. ",
     tech: ["TypeScript", "Next.js", "React.js", "Node.js", "Tailwind", "React Router", "Swiper JS", "AOS"],
-    image: "/images/Aimra.png",
+    image: "/images/Aimra.webp",
     link: "https://aimra-by-divyam-sharma.netlify.app/"
   },
   {
