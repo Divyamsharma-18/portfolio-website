@@ -42,7 +42,7 @@ const AboutSection: React.FC = () => {
           variants={fadeInUp}
           transition={{ duration: 0.8 }}>
           <p className="text-gray-300 mr-4 sm:mr-0">
-            Hey there! I'm <span className="text-red-400 font-semibold">Divyam Sharma</span> – a Software Engineer & Team Lead who loves turning <span className="italic">caffeine into clean code</span>! ☕💻 I specialize in the <span className="font-semibold">MERN stack, TypeScript, and Next.js</span>, crafting web apps that are as smooth as a perfectly written regex (yes, those exist! 😆).
+            Hey there! I'm <span className="text-red-400 font-semibold">Divyam Sharma</span> – a Software Engineer & Team Lead who loves turning <span className="italic">caffeine into clean code</span>! ☕💻 I specialize in the <span className="font-semibold">MERN stack, TypeScript, Next.js and DevOps</span>, crafting web apps that are as smooth as a perfectly written regex (yes, those exist! 😆).
           </p>
           <p className="text-gray-400 mr-4 sm:mr-0">
             When I’m not debugging at 2 AM (we’ve all been there), I’m sharing my tech adventures on <span className="font-semibold text-blue-400">X</span>, talking about <span className="text-red-300">web development, open-source contributions, and career hacks</span>.
