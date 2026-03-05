@@ -39,7 +39,7 @@ export const projects = [
     title: "Number Quest Game",
     description: "A mind-bending guessing game with a stunning UI, where every choice brings you closer to victory or deepens the mystery. ",
     tech: ["JavaScript", "Tailwind", "CSS", "HTML"],
-    image: "/images/NumbeQuestGame.png",
+    image: "/images/NumbeQuestGame.webp",
     link: "https://numberquestgame.netlify.app/" 
   },
   {
