@@ -61,7 +61,7 @@ export const projects = [
     title: "Nintendo Login Form",
     description: "A playful yet polished login interface inspired by Nintendo’s aesthetic, featuring vibrant visuals, smooth transitions, and a clean user experience tailored for game lovers.",
     tech: ["JavaScript", "CSS", "HTML"],
-    image: "/images/NintendoForm.png",
+    image: "/images/NintendoForm.webp",
     link: "https://nintendo-login-form.netlify.app/" 
   },
   {
