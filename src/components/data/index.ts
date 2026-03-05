@@ -32,7 +32,7 @@ export const projects = [
     title: "DFoodApp",
     description: "Frontend application for a food delivery platform, enabling users to browse restaurants, view menus, and place orders seamlessly.",
     tech: ["React.js", "Tailwind", "CSS", "HTML", "Swiper JS", "ScrollReveal"],
-    image: "/images/DFoodApp.png",
+    image: "/images/DFoodApp.webp",
     link: "https://dfoodapp-by-divyam-sharma.netlify.app" 
   },
   {
