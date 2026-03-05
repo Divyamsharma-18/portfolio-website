@@ -112,7 +112,7 @@ export const projects = [
     title: "Calendar",
     description: "A beautifully designed, intuitive calendar with seamless smooth navigation, and a modern UI that makes scheduling effortless, never miss an important date again!",
     tech: ["JavaScript", "Tailwind", "CSS", "HTML"],
-    image: "/images/Calendar.png",
+    image: "/images/Calendar.webp",
     link: "https://minicalendarforyou.netlify.app/"
   },
   {
