@@ -75,7 +75,7 @@ export const projects = [
     title: "Count It Down",
     description: " Not just a countdown, but a vibe! A futuristic, ultra-smooth timer that builds anticipation with sleek animations and epic visuals, and precision timing for every big moment.",
     tech: ["JavaScript", "Tailwind", "CSS", "HTML"],
-    image: "/images/CountItDown.png",
+    image: "/images/CountItDown.webp",
     link: "https://count-it-down-with-me.netlify.app/" 
   },
   {
