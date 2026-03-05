@@ -56,7 +56,12 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) => {
               animate="visible"
               whileHover={{ scale: 1.05 }}
             >
-              <img src={project.image} alt={project.title} className="w-full h-auto object-cover" />
+              <img
+                src={project.image}
+                alt={project.title}
+                loading="lazy"
+                className="w-full h-auto object-cover"
+              />
               <div className="p-6">
                 <h3 className="text-xl font-semibold text-white">{project.title}</h3>
                 <p className="mt-2 text-gray-300">{project.description}</p>
