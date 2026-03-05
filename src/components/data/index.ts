@@ -11,7 +11,7 @@ export const projects = [
     title: "DNewsApp",
     description: "A dynamic news aggregation platform delivering real-time global headlines. Features include category filtering, search functionality, and a seamless, responsive reading experience powered by live API integration.",
     tech: ["TypeScript", "Next.js", "NewsAPI", "SEO", "Tailwind", "Context API", "React Router", "JavaScript"],
-    image: '/images/DNewsApp.png',
+    image: '/images/DNewsApp.webp',
     link: "https://its-dnewsapp.netlify.app/"
   },
   {
