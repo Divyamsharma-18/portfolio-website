@@ -6,8 +6,9 @@ import {
 import {
   SiTypescript, SiNextdotjs, SiMongodb, SiExpress, SiJavascript, SiFigma,
   SiFirebase, SiThreedotjs, SiChakraui, SiFramer, SiTailwindcss, SiBootstrap,
-  SiWordpress, SiGithubactions, SiDocker
+  SiWordpress, SiGithubactions, SiDocker, SiNginx, SiNestjs, SiPostgresql
 } from "react-icons/si";
+import { FaTerminal } from "react-icons/fa";
 
 const SkillsSection: React.FC = () => {
   const fadeInUp = {
@@ -46,6 +47,10 @@ const SkillsSection: React.FC = () => {
     { full: "AI/ML Integration", short: "AI/ML", icon: <FaRobot /> },
     { full: "CI/CD", short: "CI/CD", icon: <SiGithubactions /> },
     { full: "Docker", short: "Docker", icon: <SiDocker /> },
+    { full: "Bash", short: "Bash", icon: <FaTerminal /> },
+    { full: "Nginx", short: "Nginx", icon: <SiNginx /> },
+    { full: "NestJS", short: "NestJS", icon: <SiNestjs /> },
+    { full: "SQL / PostgreSQL", short: "SQL", icon: <SiPostgresql /> },
   ];
 
   return (
