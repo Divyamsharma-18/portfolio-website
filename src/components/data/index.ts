@@ -4,7 +4,7 @@ export const projects = [
     title: "PaintDwell",
     description: "Full-stack e-commerce solution built with MERN stack, designed for selling paintings and artwork, featuring real-time inventory, payment processing, and admin dashboard.",
     tech: ["MongoDB", "Express.js", "React.js", "Node.js", "Firebase", "Tailwind", "Twilio", "Auth0"],
-    image: '/images/PaintDwell.png',
+    image: '/images/PaintDwell.webp',
     link: "https://paintdwell.netlify.app/"
   },
   {
