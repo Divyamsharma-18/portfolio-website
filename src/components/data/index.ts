@@ -119,7 +119,7 @@ export const projects = [
     title: "Usability Hub",
     description: "A cutting-edge UX testing platform that helps designers and developers gather real user feedback through quick tests, heatmaps, and surveys for smarter design decisions. ",
     tech: ["JavaScript", "Tailwind", "CSS", "HTML"],
-    image: "/images/UsabilityHub.png",
+    image: "/images/UsabilityHub.webp",
     link: "https://usabilityhub-divyamsharma.netlify.app/#"
   },
   
