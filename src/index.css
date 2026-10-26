@@ -3,7 +3,6 @@
 @tailwind utilities;
 
 /* Custom cursor */
-/* Custom cursor */
 .custom-cursor {
   display: none;
   pointer-events: none;
@@ -11,6 +10,16 @@
   z-index: 9999;
   left: 0;
   top: 0;
+  width: 40px;
+  height: 40px;
+  opacity: 0;
+  will-change: transform;
+}
+
+.custom-cursor-star {
+  position: absolute;
+  left: 10px;
+  top: 10px;
   width: 20px;
   height: 20px;
   clip-path: polygon(50% 0%,
@@ -24,21 +33,37 @@
       2% 35%,
       39% 35%);
   background: #ffd700;
-  scale: 1;
-  opacity: 0;
-  transition: scale 0.1s ease;
-  will-change: transform;
+  transition: transform 0.1s ease;
 }
 
 .custom-cursor.is-visible {
   opacity: 1;
 }
 
-.custom-cursor.is-hovering {
-  scale: 1.5;
+.custom-cursor.is-hovering .custom-cursor-star {
+  transform: scale(1.35);
 }
 
-@media (min-width: 768px) {
+.cursor-trail {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.cursor-trail-star {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  pointer-events: none;
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+  will-change: transform, opacity;
+}
+
+@media (min-width: 768px) and (hover: hover) and (pointer: fine) {
 
   html,
   body,
@@ -58,6 +83,21 @@
 
   .custom-cursor {
     display: block;
+  }
+
+  .cursor-trail {
+    display: block;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor-trail {
+    display: none !important;
+  }
+
+  .custom-cursor,
+  .custom-cursor-star {
+    transition: none;
   }
 }
 
