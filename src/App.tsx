@@ -11,6 +11,7 @@ import AboutSection from './components/AboutSection';
 import ExperienceSection from './components/ExperienceSection';
 import SkillsSection from './components/SkillsSection';
 import ProjectsSection from './components/ProjectsSection';
+import BlogsSection from './components/BlogsSection';
 // import ContactSection from './components/ContactSection';
 import { ContactSection,SurpriseSection } from './components/ContactSection';
 import Footer from './components/Footer';
@@ -45,6 +46,7 @@ function App() {
       <ExperienceSection />
       <SkillsSection />
       <ProjectsSection projects={projects} />
+      <BlogsSection />
       <ContactSection />
       <SurpriseSection />
       <Footer />
@@ -53,4 +55,3 @@ function App() {
 }
 
 export default App;
-

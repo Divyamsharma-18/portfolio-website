@@ -28,6 +28,7 @@ const Navbar: React.FC<NavbarProps> = ({ isMenuOpen, setIsMenuOpen }) => {
               <a href="#experience" className="text-md text-white hover:text-indigo-300 transition-colors">Experience</a>
               <a href="#skills" className="text-md text-white hover:text-indigo-300 transition-colors">Skills</a>
               <a href="#projects" className="text-md text-white hover:text-indigo-300 transition-colors">Projects</a>
+              <a href="#blogs" className="text-md text-white hover:text-indigo-300 transition-colors">Blogs</a>
               <a href="#contact" className="text-md text-white hover:text-indigo-300 transition-colors">Contact</a>
             </div>
             <div className="md:hidden flex items-center">
@@ -55,6 +56,7 @@ const Navbar: React.FC<NavbarProps> = ({ isMenuOpen, setIsMenuOpen }) => {
             <a href="#experience" className="block text-lg text-white hover:text-indigo-300 transition-colors">Experience</a>
             <a href="#skills" className="block text-lg text-white hover:text-indigo-300 transition-colors">Skills</a>
             <a href="#projects" className="block text-lg text-white hover:text-indigo-300 transition-colors">Projects</a>
+            <a href="#blogs" className="block text-lg text-white hover:text-indigo-300 transition-colors">Blogs</a>
             <a href="#contact" className="block text-lg  text-white hover:text-indigo-300 transition-colors">Contact</a>
           </div>
         </motion.div>
