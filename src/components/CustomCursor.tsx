@@ -1,25 +1,32 @@
-import { useEffect, useState } from 'react';
-import { motion } from 'framer-motion';
+import { useEffect, useRef } from 'react';
 
 export default function CustomCursor() {
-  const [position, setPosition] = useState({ x: 0, y: 0 });
-  const [isHovering, setIsHovering] = useState(false);
+  const cursorRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    let x = 0;
+    let y = 0;
+    let animationFrame: number | null = null;
+
     const updatePosition = (e: MouseEvent) => {
-      requestAnimationFrame(() => {
-        setPosition({ x: e.clientX, y: e.clientY });
+      x = e.clientX;
+      y = e.clientY;
+
+      if (animationFrame !== null) return;
+
+      animationFrame = requestAnimationFrame(() => {
+        const cursor = cursorRef.current;
+        if (cursor) {
+          cursor.style.transform = `translate3d(${x}px, ${y}px, 0) translate(-50%, -50%)`;
+          cursor.classList.add('is-visible');
+        }
+        animationFrame = null;
       });
     };
 
     const updateHoverState = (e: MouseEvent) => {
-      const target = e.target as HTMLElement;
-      setIsHovering(
-        target.tagName === 'A' || 
-        target.tagName === 'BUTTON' || 
-        target.closest('a') !== null || 
-        target.closest('button') !== null
-      );
+      if (!(e.target instanceof Element)) return;
+      cursorRef.current?.classList.toggle('is-hovering', Boolean(e.target.closest('a, button')));
     };
 
     window.addEventListener('mousemove', updatePosition);
@@ -28,17 +35,9 @@ export default function CustomCursor() {
     return () => {
       window.removeEventListener('mousemove', updatePosition);
       window.removeEventListener('mouseover', updateHoverState);
+      if (animationFrame !== null) cancelAnimationFrame(animationFrame);
     };
   }, []);
 
-  return (
-    <motion.div
-      className="custom-cursor"
-      style={{
-        left: position.x - 10,
-        top: position.y - 10,
-        transform: `scale(${isHovering ? 1.5 : 1})`
-      }}
-    />
-  );
+  return <div ref={cursorRef} className="custom-cursor" />;
 }
