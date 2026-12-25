@@ -1,6 +1,13 @@
 
 export const projects = [
   {
+    title: "README Garden",
+    description: "An AI-powered documentation tool that turns GitHub repository details into polished, personality-driven README files in seconds, with live Markdown previews and AI rewrites.",
+    tech: ["OpenAI GPT-4o", "Supabase","Payment Gateway", "PayPal", "Next.js", "TypeScript", "Framer Motion"],
+    image: "/images/ReadmeGarden.webp",
+    link: "https://readmegarden.vercel.app/"
+  },
+  {
     title: "PaintDwell",
     description: "Full-stack e-commerce solution built with MERN stack, designed for selling paintings and artwork, featuring real-time inventory, payment processing, and admin dashboard.",
     tech: ["MongoDB", "Express.js", "React.js", "Node.js", "Firebase", "Tailwind", "Twilio", "Auth0"],
@@ -9,8 +16,8 @@ export const projects = [
   },
   {
     title: "DNewsApp",
-    description: "A dynamic news aggregation platform delivering real-time global headlines. Features include category filtering, search functionality, and a seamless, responsive reading experience powered by live API integration.",
-    tech: ["TypeScript", "Next.js", "NewsAPI", "SEO", "Tailwind", "Context API", "React Router", "JavaScript"],
+    description: "A dynamic news aggregation platform delivering real-time global headlines. Features include category filtering, search functionality, and a seamless reading experience.",
+    tech: ["TypeScript", "Next.js", "NewsAPI", "SEO", "Tailwind", "Context API", "React Router"],
     image: '/images/DNewsApp.webp',
     link: "https://its-dnewsapp.netlify.app/"
   },
@@ -30,21 +37,21 @@ export const projects = [
   },
   {
     title: "DFoodApp",
-    description: "Frontend application for a food delivery platform, enabling users to browse restaurants, view menus, and place orders seamlessly.",
+    description: "Frontend application for a food delivery platform, enabling users to browse restaurants, view menus, and place orders seamlessly, with real-time updates.",
     tech: ["React.js", "Tailwind", "CSS", "HTML", "Swiper JS", "ScrollReveal"],
     image: "/images/DFoodApp.webp",
     link: "https://dfoodapp-by-divyam-sharma.netlify.app" 
   },
   {
     title: "Number Quest Game",
-    description: "A mind-bending guessing game with a stunning UI, where every choice brings you closer to victory or deepens the mystery. ",
+    description: "A mind-bending guessing game with a stunning UI, where every choice brings you closer to victory or deepens the mystery with great animations and immersive gameplay.",
     tech: ["JavaScript", "Tailwind", "CSS", "HTML"],
     image: "/images/NumbeQuestGame.webp",
     link: "https://numberquestgame.netlify.app/" 
   },
   {
     title: "Guess The Word",
-    description: "A thrilling word-guessing game designed for coders and IT pros, packed with tech terms, programming jargon, and epic brain teasers.",
+    description: "A thrilling word-guessing game designed for coders and IT pros, packed with tech terms, programming jargon, and epic brain teasers. Can you guess the word?",
     tech: ["JavaScript", "Tailwind", "CSS", "HTML"],
     image: "/images/GuessTheWord.png",
     link: "https://guesstheword-coders-version.netlify.app/"
