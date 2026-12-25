@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Github, Linkedin, Mail, Twitter, Gamepad2 } from 'lucide-react';
-import { SiPeerlist } from "react-icons/si";
+import { SiPeerlist, SiProducthunt } from "react-icons/si";
 import AnimatedName from './AnimatedName';
 import { Canvas } from '@react-three/fiber';
 import DeveloperModel from './DeveloperModel';
@@ -95,6 +95,16 @@ const HeroSection: React.FC = () => {
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.95 }}>
                 <SiPeerlist size={21} />
+              </motion.a>
+              <motion.a
+                href="https://www.producthunt.com/@heydivyamsharma"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Product Hunt"
+                className="text-gray-300 hover:text-white transition-colors social-icon"
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.95 }}>
+                <SiProducthunt size={24} />
               </motion.a>
               <motion.a
                 href="https://divyam-sharma.itch.io/"
